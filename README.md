@@ -1,0 +1,1 @@
+# Lenovo-YZGD19-bootloader
